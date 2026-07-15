@@ -1,76 +1,65 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=170&section=header&text=Alex%20Muthomi&fontSize=66&fontAlignY=34&fontColor=70d1f4&desc=Backend%20Engineer%20%7C%20Founder%20of%20BackToFront%20Development&descAlignY=68&descAlign=50&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=170&section=header&text=Alex%20Muthomi&fontSize=66&fontAlignY=34&fontColor=70d1f4&desc=Software%20Engineer%20%7C%20Backend%20Systems%20%7C%20BackToFront%20Development&descAlignY=68&descAlign=50&animation=fadeIn" />
 </div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alex-mputhia"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:muthomialex64@gmail.com?subject=Backend%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:muthomialex64@gmail.com?subject=Software%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/ALEX-MUTHOMI"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python" />
   <img src="https://img.shields.io/badge/Django-111827?style=flat-square&logo=django" />
-  <img src="https://img.shields.io/badge/DRF-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript" />
   <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql" />
   <img src="https://img.shields.io/badge/Redis-111827?style=flat-square&logo=redis" />
   <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker" />
+  <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazon-aws" />
   <img src="https://img.shields.io/badge/Terraform-111827?style=flat-square&logo=terraform" />
 </p>
 
 ---
 
-## Backend Systems Profile
+## About
 
-**Backend engineer building Django/DRF systems where API architecture, tenant-safe data models, async workflows, security, and runtime reliability have to hold together under real product constraints.**
+Software engineer focused on **backend systems** and the product surfaces that depend on them. I design APIs, data models, async workflows, and deployment runtimes so they stay correct under concurrency, retries, and real provider integrations.
 
-- **What I build:** multi-tenant APIs, secure file-ingestion pipelines, Celery-backed workflows, webhook/event boundaries, quota ledgers, and deployment-ready backend services.
-- **How I engineer:** explicit domain boundaries, permission-first access models, idempotent state transitions, failure-aware data integrity, reproducible runtime setup, and security-focused test coverage.
-- **Business context:** through **BackToFront Development**, I translate product requirements into maintainable backend systems with clear architecture, operational constraints, and reviewable engineering evidence.
+Through **BackToFront Development** I ship maintainable systems with clear domain boundaries, security-minded defaults, and reviewable engineering evidence.
 
-**Current focus:** backend engineering, API architecture, Python/Django systems, cloud backend foundations, and platform-adjacent product engineering.
+**Current focus:** Django/DRF backends, Nuxt/TypeScript frontends, payments & webhooks, multi-tenant data isolation, Dockerized delivery, and AWS/Terraform infrastructure.
 
-## Backend + Systems Positioning
+---
 
-I am best evaluated as a backend engineer with strong systems-engineering range: I design APIs, data models, async workflows, tenant boundaries, and runtime foundations with failure modes in mind.
+## Featured projects
 
-- **Backend engineering:** Django REST Framework APIs, authentication, authorization, validation boundaries, domain services, selectors, and policy layers.
-- **Distributed-system patterns:** Celery/Redis workers, event contracts, webhook ingestion, object-storage handoff, idempotency, replay protection, retry/backoff paths, and dead-letter handling.
-- **DDD-style boundaries:** tenant, gallery, ingestion, billing, curriculum, grading, events, and identity are modeled as explicit domains rather than controller-heavy feature folders.
-- **Production readiness:** Docker-first services, Compose isolation, Linux/Nginx patterns, CI/security gates, Make targets, Terraform, AWS-oriented deployment, and reproducible diagnostics.
+### [AestheticOS](https://github.com/ALEX-MUTHOMI/aesthetic-os) — flagship (public)
 
-## Production Portfolio
+Full-stack **spa & beauty booking OS** for Shee Aesthetics: portfolio gallery, appointment holds, M-Pesa checkout, staff portal, and an immutable billing ledger.
+
+- Django 6 + Nuxt 3 SSR (TypeScript), PostgreSQL, Redis, Celery
+- DB-level overlap protection, webhook idempotency, checkout/billing separation
+- CI with security scans, load/chaos suites, and acceptance tests
 
 ### [PhotoBox-API](https://github.com/ALEX-MUTHOMI/PhotoBox-API)
 
-**Scope:** multi-tenant photography SaaS backend for secure media ingestion, object-storage delivery, quota integrity, signed access, billing events, and asynchronous processing.
-- **Backend architecture:** DRF coordinates tenant state, gallery access, quota reservations, signed delivery, billing/webhook integrity, and Celery-backed post-processing.
-- **Distributed-system patterns:** small uploads use API validation plus worker handoff; large uploads use presigned direct-to-R2 tickets so Django does not carry heavy binary traffic.
-- **Data integrity:** storage accounting is handled as a quota ledger with row locking, race protection, idempotent transitions, payload-hash replay defense, and audit-friendly failure paths.
-- **Security/reliability:** covers cross-tenant access, MIME/path validation, decompression-bomb checks, HMAC verification, replay windows, signed URL TTLs, webhook ghost keys, and R2 outage behavior.
-- **Evidence:** `gallery` | `ingestion` | `billing` | `webhooks` | Celery | Redis | Cloudflare R2 | security tests | API docs
+Multi-tenant photography SaaS backend: secure media ingestion, Cloudflare R2 vault, quota ledger, billing webhooks, Celery post-processing, Terraform/AWS runtime.
 
----
+### [ticketing-system](https://github.com/ALEX-MUTHOMI/ticketing-system)
+
+Multi-company ticketing platform: checkout holds, payments, QR tickets, check-in, refunds, and settlements.
 
 ### [DARASA-API](https://github.com/ALEX-MUTHOMI/DARASA-API)
 
-**Scope:** academic ERP backend foundation for schema tenancy, curriculum governance, grading workflows, event contracts, tenant-scoped access, reporting readiness, and deterministic runtime behavior.
-- **Backend architecture:** tenant provisioning, academics, curriculum, events, grading, portals, core identity, selectors, services, and policies are separated into domain-owned boundaries.
-- **Distributed-system patterns:** the event backbone is application-level and broker-ready, with payload contracts, producer allowlists, idempotency keys, retry policy, dead-letter classification, priority ordering, partition keys, and audit hashing.
-- **Domain design:** curriculum and grading workflows use deterministic algorithms for impact analysis, regulatory notice classification, grading compilation, report readiness, role analytics, correction safety, and report snapshot integrity.
-- **Runtime reliability:** Docker-first stack with PostgreSQL, Redis, Celery worker/beat, Poetry dependencies, service containers, Make targets, CI/security gates, opt-in chaos tests, toxiproxy config, and reproducible checks.
-- **Evidence:** `tenant` | `academics` | `curriculum` | `events` | `grading` | DDD-style boundaries | event backbone | security docs | testing strategy
-
----
+Academic ERP backend foundation: schema tenancy, curriculum/grading domains, application-level event backbone, Docker-first runtime with CI/security gates.
 
 ### [RECIPE-APP-API](https://github.com/ALEX-MUTHOMI/RECIPE-APP-API)
 
-**Scope:** backend API and deployment automation baseline under the BackToFront Development brand.
-- **Backend architecture:** authenticated recipe, tag, ingredient, image-upload, and user-management APIs with DRF, PostgreSQL, user-scoped querysets, nested serializers, filtering, and API tests.
-- **Runtime design:** Docker/Compose workflows, wait-for-database orchestration, Nginx proxy configuration, deploy-oriented service files, and repeatable local/runtime setup.
-- **Evidence:** user isolation | serializer design | API tests | image upload handling | Docker deployment baseline
+API + deployment baseline: authenticated DRF APIs, Docker/Compose/Nginx parity, TDD coverage, AWS network isolation patterns.
 
-## Engineering Operating Model
+---
+
+## How I work
 
 <p align="center">
   <img src="https://img.shields.io/badge/API%20Architecture-0d1117?style=for-the-badge&logo=django&logoColor=70d1f4" />
@@ -79,36 +68,33 @@ I am best evaluated as a backend engineer with strong systems-engineering range:
   <img src="https://img.shields.io/badge/Runtime%20Reliability-0d1117?style=for-the-badge&logo=docker&logoColor=70d1f4" />
 </p>
 
-I do not treat backend work as endpoint wiring. I design the API surface, domain boundaries, async execution path, data integrity rules, and deployment runtime as one system.
+- **API layer:** Django REST Framework, authz, serializers, services/selectors, policy checks
+- **Workflow layer:** Celery, Redis, webhooks, idempotency, retry/backoff, dead-letter paths
+- **Data layer:** PostgreSQL, tenant isolation, row locking, ledgers, audit-friendly transitions
+- **Runtime layer:** Docker, Compose, Nginx, CI gates, Terraform, AWS-oriented deploy
+- **Frontend:** Nuxt 3, Vue 3, TypeScript where the product needs an SSR surface
 
-- **API layer:** Python, Django, DRF, authentication, authorization, serializers, permissions, validation, service boundaries, selectors, and policy checks.
-- **Workflow layer:** Celery, Redis, event contracts, webhook ingestion, idempotency keys, retry/backoff paths, dead-letter handling, and replay-safe processing.
-- **Data layer:** PostgreSQL, tenant isolation, row locking, quota ledgers, audit trails, schema discipline, and failure-aware state transitions.
-- **Runtime layer:** Docker, Docker Compose, Linux, Nginx, CI/CD gates, Make targets, Terraform, AWS-oriented deployment patterns, and reproducible diagnostics.
-- **Review layer:** security checks, red-team scenarios, test automation, production-readiness notes, architecture documentation, and failure-mode analysis.
+---
 
-## Core Stack
+## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,aws,terraform,linux,nginx,githubactions" height="42" />
+  <img src="https://skillicons.dev/icons?i=python,django,ts,vue,nuxt,postgres,redis,docker,aws,terraform,linux,nginx,githubactions" height="42" />
 </p>
 
-**Primary:** Python, Django REST Framework, PostgreSQL, Redis, Celery, Docker<br/>
-**Infrastructure:** Docker Compose, Linux, Nginx, Terraform, AWS-oriented deployment<br/>
-**Engineering focus:** backend architecture, distributed-system patterns, DDD-style boundaries, secure file workflows, event-driven foundations, CI/security gates, and technical documentation
+**Primary:** Python, Django REST Framework, PostgreSQL, Redis, Celery, Docker  
+**Product UI:** TypeScript, Nuxt 3, Vue 3  
+**Infrastructure:** Docker Compose, Linux, Nginx, Terraform, AWS (ECS Fargate, ALB, RDS, S3), Cloudflare R2
 
-## Build Cadence
+---
 
-<div align="center">
-  <sub>Public activity reflects continuous backend systems work, architecture documentation, tests, and project hardening across the portfolio.</sub>
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=ALEX-MUTHOMI&locale=en&mode=weekly&theme=tokyonight&hide_border=true&border_radius=5" width="92%" alt="GitHub streak graph" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ALEX-MUTHOMI&bg_color=0d1117&color=70d1f4&line=70d1f4&point=FFFFFF&hide_border=true" width="92%" alt="GitHub activity graph" />
-</div>
+## Build cadence
 
-<br/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ALEX-MUTHOMI&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=70d1f4&icon_color=70d1f4&text_color=c9d1d9" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALEX-MUTHOMI&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=70d1f4&text_color=c9d1d9" height="165" />
+</p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=90&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=footer" />
 </div>
