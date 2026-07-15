@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alex-mputhia"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/alex-muthomi-583b31406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:muthomialex64@gmail.com?subject=Software%20Engineering%20Opportunity"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/ALEX-MUTHOMI"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
@@ -27,19 +27,11 @@ Software engineer focused on **backend systems** and the product surfaces that d
 
 Through **BackToFront Development** I ship maintainable systems with clear domain boundaries, security-minded defaults, and reviewable engineering evidence.
 
-**Current focus:** Django/DRF backends, Nuxt/TypeScript frontends, payments & webhooks, multi-tenant data isolation, Dockerized delivery, and AWS/Terraform infrastructure.
+**Current focus:** Django/DRF backends, payments & webhooks, multi-tenant data isolation, Dockerized delivery, AWS/Terraform infrastructure, and TypeScript/Nuxt when a full product UI is part of the build.
 
 ---
 
-## Featured projects
-
-### [AestheticOS](https://github.com/ALEX-MUTHOMI/aesthetic-os) — flagship (public)
-
-Full-stack **spa & beauty booking OS** for Shee Aesthetics: portfolio gallery, appointment holds, M-Pesa checkout, staff portal, and an immutable billing ledger.
-
-- Django 6 + Nuxt 3 SSR (TypeScript), PostgreSQL, Redis, Celery
-- DB-level overlap protection, webhook idempotency, checkout/billing separation
-- CI with security scans, load/chaos suites, and acceptance tests
+## Selected projects
 
 ### [PhotoBox-API](https://github.com/ALEX-MUTHOMI/PhotoBox-API)
 
@@ -48,6 +40,10 @@ Multi-tenant photography SaaS backend: secure media ingestion, Cloudflare R2 vau
 ### [ticketing-system](https://github.com/ALEX-MUTHOMI/ticketing-system)
 
 Multi-company ticketing platform: checkout holds, payments, QR tickets, check-in, refunds, and settlements.
+
+### [AestheticOS](https://github.com/ALEX-MUTHOMI/aesthetic-os)
+
+Spa & beauty booking product: portfolio gallery, appointment holds, M-Pesa checkout, staff portal, immutable billing ledger (Django + Nuxt/TypeScript).
 
 ### [DARASA-API](https://github.com/ALEX-MUTHOMI/DARASA-API)
 
@@ -72,7 +68,7 @@ API + deployment baseline: authenticated DRF APIs, Docker/Compose/Nginx parity, 
 - **Workflow layer:** Celery, Redis, webhooks, idempotency, retry/backoff, dead-letter paths
 - **Data layer:** PostgreSQL, tenant isolation, row locking, ledgers, audit-friendly transitions
 - **Runtime layer:** Docker, Compose, Nginx, CI gates, Terraform, AWS-oriented deploy
-- **Frontend:** Nuxt 3, Vue 3, TypeScript where the product needs an SSR surface
+- **Frontend:** Nuxt 3, Vue 3, TypeScript when the product needs an SSR surface
 
 ---
 
