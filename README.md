@@ -1,23 +1,13 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3864,50:0f766e,100:38b2ac&height=220&section=header&text=Alex%20Muthomi&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer&descSize=20&descAlignY=58&descColor=e6fffa&animation=fadeIn" />
-</p>
-
-<div align="center">
-
-Nairobi, Kenya
-
-<p>
-  <a href="https://cliptude.com"><img src="https://img.shields.io/badge/Live%20Product%20%E2%86%92%20Cliptude-0f766e?style=for-the-badge" /></a>
-  <a href="mailto:muthomialex64@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/alex-muthomi-583b31406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3864,50:0f766e,100:38b2ac&height=230&section=header&text=Alex%20Muthomi&fontSize=50&fontColor=ffffff&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20Nairobi%2C%20Kenya&descSize=18&descAlignY=56&descColor=e6fffa&animation=fadeIn" />
+  <br />
+  <a href="https://cliptude.com"><img src="https://img.shields.io/badge/Live%20Product%20%E2%86%92%20Cliptude-0f766e?style=for-the-badge" /></a>&nbsp;
+  <a href="mailto:muthomialex64@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/alex-muthomi-583b31406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
   <a href="https://github.com/ALEX-MUTHOMI"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p>
+  <br />
   <img src="https://skillicons.dev/icons?i=python,django,ts,react,vue,nuxt,postgres,redis,docker,aws,terraform,linux,nginx,githubactions" height="36" />
 </p>
-
-</div>
 
 ---
 
