@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:e6fffa,100:ccfbf1&height=44&section=header&text=About&fontSize=20&fontColor=0f766e&fontAlignY=50" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1f3864,100:0d1b3d&height=52&section=header&text=About&fontSize=20&fontColor=e6fffa&fontAlignY=48" />
 </p>
 
 I am a software engineer in Nairobi, Kenya. I build and ship web applications end to end:
@@ -26,7 +26,7 @@ have built **PhotoBox**, a complete photography SaaS, and I handle the parts tha
 production: payments, customer data, and safe deployments.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:e6fffa,100:ccfbf1&height=44&section=header&text=Featured%20Projects&fontSize=20&fontColor=0f766e&fontAlignY=50" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1f3864,100:0d1b3d&height=52&section=header&text=Featured%20Projects&fontSize=20&fontColor=e6fffa&fontAlignY=48" />
 </p>
 
 | Project | What it does |
@@ -37,7 +37,7 @@ production: payments, customer data, and safe deployments.
 | 🍲 **Recipe App API** — [Repo](https://github.com/ALEX-MUTHOMI/RECIPE-APP-API) | Deployment baseline: Docker and Compose parity with production, Nginx, Terraform-defined AWS network. |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:e6fffa,100:ccfbf1&height=44&section=header&text=What%20I%20Do%20Well&fontSize=20&fontColor=0f766e&fontAlignY=50" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1f3864,100:0d1b3d&height=52&section=header&text=What%20I%20Do%20Well&fontSize=20&fontColor=e6fffa&fontAlignY=48" />
 </p>
 
 - **AI product engineering** — AI models and media pipelines behind billable products
@@ -45,15 +45,6 @@ production: payments, customer data, and safe deployments.
 - **Payments** — M-Pesa and Lemon Squeezy, idempotent webhooks, append-only ledgers
 - **Cloud automation** — Docker, Terraform, and GitHub Actions
 - **Reliable delivery** — automated TDD, retries, dead-letter handling, structured logs
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:e6fffa,100:ccfbf1&height=44&section=header&text=Build%20Cadence&fontSize=20&fontColor=0f766e&fontAlignY=50" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ALEX-MUTHOMI&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=38b2ac&icon_color=38b2ac&text_color=c9d1d9" height="150" />&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALEX-MUTHOMI&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=38b2ac&text_color=c9d1d9" height="150" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3864,50:0f766e,100:38b2ac&height=110&section=footer" />
